@@ -1,0 +1,31 @@
+deal_id,customer,plan,list_arr,discount_pct,net_arr,term_months,contract_start,signed_date,billing_frequency,sales_rep
+NP-0101,Welbrin Retail,Growth,132000,0,132000,24,2025-03-01,2025-02-10,Quarterly,T. Okafor
+NP-0103,Driftwood Labs,Pro,84000,0,84000,24,2025-04-01,2025-03-11,Quarterly,M. Cho
+NP-0106,Lumen Freight,Platform,216000,0,216000,24,2025-05-01,2025-04-12,Quarterly,A. Reyes
+NP-0109,Ostravane Health,Enterprise,480000,15,408000,24,2025-06-01,2025-05-13,Quarterly,D. Nguyen
+NP-0112,Dunmarrow Field Services,Growth,96000,0,96000,24,2025-07-01,2025-06-14,Quarterly,S. Patel
+NP-0115,Yarrowby Media,Pro,120000,0,120000,24,2025-03-01,2025-02-15,Quarterly,L. Bianchi
+NP-0118,Trevanok Analytics,Growth,144000,0,144000,24,2025-04-01,2025-03-16,Quarterly,T. Okafor
+NP-0121,Hollinsedge Logistics,Platform,180000,0,180000,24,2025-05-01,2025-04-17,Quarterly,M. Cho
+NP-0124,Kestrowe Mobility,Enterprise,390000,20,312000,24,2025-06-01,2025-05-18,Quarterly,A. Reyes
+NP-0127,Tolvering Financial,Pro,108000,0,108000,24,2025-07-01,2025-06-19,Quarterly,D. Nguyen
+NP-0130,Vashcombe Industrial,Growth,72000,0,72000,24,2025-03-01,2025-02-20,Quarterly,S. Patel
+NP-0133,Ilmarek Robotics,Platform,240000,0,240000,24,2025-04-01,2025-03-21,Quarterly,L. Bianchi
+NP-0136,Orrinvale Energy,Enterprise,450000,20,360000,24,2025-05-01,2025-04-10,Quarterly,T. Okafor
+NP-0139,Pellavar Shipping,Growth,156000,0,156000,24,2025-06-01,2025-05-11,Quarterly,M. Cho
+NP-0142,Fennimoor Education,Pro,90000,0,90000,24,2025-07-01,2025-06-12,Quarterly,A. Reyes
+NP-0145,Scarrowdale Outdoor,Growth,114000,0,114000,24,2025-03-01,2025-02-13,Quarterly,D. Nguyen
+NP-0148,Emberlathe Works,Platform,204000,0,204000,24,2025-04-01,2025-03-14,Quarterly,S. Patel
+NP-0151,Calderwyn Telecom,Enterprise,495000,20,396000,24,2025-05-01,2025-04-15,Quarterly,L. Bianchi
+NP-0154,Larkspur Beauty,Pro,78000,0,78000,24,2025-06-01,2025-05-16,Quarterly,T. Okafor
+NP-0157,Marlowick Publishing,Growth,126000,0,126000,24,2025-07-01,2025-06-17,Quarterly,M. Cho
+NP-0160,Brakkenfel Gaming,Platform,192000,0,192000,24,2025-03-01,2025-02-18,Quarterly,A. Reyes
+NP-0163,Wendlecott Insurance,Enterprise,435000,20,348000,24,2025-04-01,2025-03-19,Quarterly,D. Nguyen
+NP-0166,Averholt Hospitality,Growth,102000,0,102000,24,2025-05-01,2025-04-20,Quarterly,S. Patel
+NP-0169,Tarrowgate Construction,Pro,96000,0,96000,24,2025-06-01,2025-05-21,Quarterly,L. Bianchi
+BAST-0149,Bastwick Security,Enterprise,312400,0,312400,36,2024-10-01,2024-09-18,Quarterly,M. Cho
+CINT-0202,Cintavo Media,Pro,171600,30,120120,24,2025-01-01,2024-12-10,Quarterly,T. Okafor
+QUAN-0175,Quandrel Labs,Platform,96000,0,96000,12,2025-10-01,2025-08-22,Quarterly,S. Patel
+VANT-0231,"Vantelow Technologies, Inc.",Growth,148000,0,148000,12,2025-10-01,2025-09-12,Quarterly,A. Reyes
+SABL-0188,Sablewood Systems,Enterprise,260000,35,169000,24,2026-01-01,2025-10-09,Quarterly,L. Bianchi
+MERI-0210,Merindale Supply Co.,Enterprise,216000,10,194400,24,2025-07-01,2025-06-12,Quarterly,D. Nguyen
