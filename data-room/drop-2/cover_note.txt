@@ -1,0 +1,12 @@
+Narrowpine Software, Inc. - data room, second drop
+ILLUSTRATIVE SYNTHETIC DATA
+
+This drop answers the buyer's request list. 3 requests are answered with documents in this folder:
+
+  RQ-001  Vantelow_Technologies_Invoicing_Direction.pdf
+  RQ-002  Narrowpine_Deal_Desk_Exception_DDX-2025-077.pdf
+  RQ-003  Merindale_Supply_Amendment_1.pdf
+
+16 requests remain outstanding. request_list.csv gives the status of every request.
+
+The quotes, invoices and usage exports are unchanged from the first drop.
